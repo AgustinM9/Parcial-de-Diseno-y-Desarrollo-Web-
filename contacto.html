@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Agustín Marcos</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body> 
+    <header class="header">
+        <h1 class="titulo-header">FICHA PERSONAL</h1>
+        <nav class="menu">
+            <a href="index.html" class="enlace-nav">Inicio</a>
+            <a href="contacto.html" class="enlace-nav">Contacto</a>
+        </nav>
+        <button id="btn-toggle-color" class="toggle-button"></button>
+    </header>
+
+    <main class="container">
+        <section class="card formulario-contacto">
+            <h2>Formulario de Contacto</h2>
+            <form id="formulario-registro">
+                
+                <label for="nombre">Nombre y apellido:</label>
+                <input type="text" id="nombre" name="nombre">
+                <p id="error-nombre" class="mensaje-error"></p> 
+                
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad">
+                <p id="error-edad" class="mensaje-error"></p> 
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <p id="error-email" class="mensaje-error"></p> 
+                
+                <label for="comentario">Comentario:</label>
+                <textarea id="comentario" name="comentario" rows="3"></textarea>
+                <p id="error-comentario" class="mensaje-error"></p> 
+                
+                <div class="botones-form">
+                    <button type="submit" id="btn-enviar" class="btn-enviar">ENVIAR</button>
+                    <button type="reset" id="btn-limpiar" class="btn-limpiar">BORRAR</button>
+                </div>
+            </form>
+            
+            <p id="mensaje-exito" class="mensaje-exito"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+    <img src="logo uade.jpg" alt="Logo de uade" class="logo-uade">
+    <p>Todos los derechos reservados</p>
+</footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

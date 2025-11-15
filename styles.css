@@ -1,0 +1,211 @@
+:root {
+    --color-header: #6c88ed;
+    --color-fondo-claro: #f4f4f4;
+    --color-fondo-oscuro: #2c3e50;
+    --color-card-claro: #e0e0e0;
+    --color-card-oscuro: #05182c;
+    --color-acento: #f39c12;
+    --color-exito: #2ecc71;
+    --color-borrar: #3498db;
+    --color-texto-claro: rgb(11, 11, 11);
+    --color-texto-oscuro: #333;
+}
+
+body {
+    font-family: Georgia, Serif;
+    background-color: var(--color-fondo-claro);
+    color: var(--color-texto-oscuro);
+    margin: 0;
+    transition: background-color 0.5s, color 0.5s;
+    padding: 0;
+}
+
+.dark-mode {
+    background-color: var(--color-fondo-oscuro);
+    color: var(--color-texto-claro);
+}
+
+.dark-mode .header {
+    background-color: #3f556b;
+}
+
+.dark-mode .card {
+    background-color: var(--color-card-oscuro);
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .datos-texto p {
+    background-color: #4b6279;
+}
+
+.dark-mode .footer {
+    background-color: #3f556b;
+    color: var(--color-texto-claro);
+}
+
+.dark-mode .github-link .github-icon {
+    background-color: var(--color-fondo-claro);
+}
+
+.header {
+    background-color: var(--color-header);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo-header {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.toggle-button {
+    background-color: #333;
+    border: none;
+    cursor: pointer;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+.footer {
+    background-color: var(--color-header);
+    color: var(--color-texto-oscuro);
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+.footer .logo-uade {
+    width: 40px;
+    margin: 0;
+}
+
+.github-link .github-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: var(--color-texto-oscuro);
+    border-radius: 50%;
+}
+
+.container {
+    padding: 20px 5%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.card {
+    background-color: var(--color-card-claro);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    color: var(--color-texto-oscuro);
+}
+
+.contenido-perfil {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.datos-texto {
+    flex-grow: 1;
+}
+
+.datos-texto p {
+    background-color: #d8f5a2;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    color: var(--color-texto-oscuro);
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 3px solid var(--color-acento);
+}
+
+.botones-secundarios a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-secundario {
+    background-color: #6a5acd;
+}
+
+.formulario-contacto input, .formulario-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.botones-form {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+.botones-form button {
+    padding: 10px 20px;
+    margin-right: 15px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.btn-enviar {
+    background-color: var(--color-exito);
+}
+
+.btn-limpiar {
+    background-color: var(--color-borrar);
+}
+
+.input-error {
+    border: 2px solid red !important;
+}
+
+.mensaje-error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: none;
+}
+
+.mensaje-exito {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid green;
+    border-radius: 5px;
+    display: none;
+}
